@@ -1,0 +1,15 @@
+column,role,type,unit,description,synthetic_range
+ph_level,input feature,numeric,pH,Acidity or alkalinity of the water sample.,6.2 to 8.8
+turbidity_ntu,input feature,numeric,NTU,Cloudiness caused by suspended particles.,0.2 to 28
+dissolved_oxygen_mg_l,input feature,numeric,mg/L,Oxygen available to aquatic biological processes.,1.5 to 11
+residual_chlorine_mg_l,input feature,numeric,mg/L,Disinfectant remaining in the distribution sample.,0 to 2.5
+water_temperature_c,input feature,numeric,°C,Temperature of the sensor sample.,12 to 38
+conductivity_us_cm,input feature,numeric,µS/cm,Electrical conductivity related to dissolved ions.,150 to 2100
+nitrate_mg_l,input feature,numeric,mg/L,Nitrate concentration in the sample.,0 to 65
+heavy_metals_index,input feature,numeric,index,Normalized synthetic metal-contamination indicator.,0 to 1
+rainfall_mm_24h,input feature,numeric,mm,Recent rainfall affecting runoff and intrusion.,0 to 120
+pipe_pressure_kpa,input feature,numeric,kPa,Pressure in the simulated distribution line.,80 to 520
+contamination_event,target label,binary,risk class,Synthetic near-term contamination event label.,generated
+record_id,metadata,text,,Synthetic row identifier,generated
+observed_at,metadata,text,,Synthetic hourly timestamp,generated
+zone,metadata,text,,Synthetic zone metadata,generated

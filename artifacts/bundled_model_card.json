@@ -1,0 +1,121 @@
+{
+  "project": "AI-Based Prediction of Urban Water Contamination Before Its Occurrence Using Environmental Sensor Data",
+  "project_slug": "urban_water",
+  "algorithm": "Histogram Gradient Boosting",
+  "task": "classification",
+  "deep_feedforward_network": false,
+  "features": [
+    "ph_level",
+    "turbidity_ntu",
+    "dissolved_oxygen_mg_l",
+    "residual_chlorine_mg_l",
+    "water_temperature_c",
+    "conductivity_us_cm",
+    "nitrate_mg_l",
+    "heavy_metals_index",
+    "rainfall_mm_24h",
+    "pipe_pressure_kpa"
+  ],
+  "target": "contamination_event",
+  "engineering": [
+    {
+      "name": "chlorine_ph_interaction",
+      "op": "multiply",
+      "left": 2,
+      "right": 0
+    },
+    {
+      "name": "runoff_pressure_ratio",
+      "op": "ratio",
+      "left": 8,
+      "right": 9
+    },
+    {
+      "name": "oxygen_turbidity_balance",
+      "op": "subtract",
+      "left": 2,
+      "right": 1
+    }
+  ],
+  "dataset_sha256": "7cb6a7b74ccc90dad54f061eb787d16d05390e0e7fc7681f91db9f0b0a206148",
+  "dataset_rows": 1200,
+  "training_rows": 1200,
+  "metrics": {
+    "accuracy": 0.8712121212121212,
+    "precision_weighted": 0.8714944475814042,
+    "recall_weighted": 0.8712121212121212,
+    "f1_weighted": 0.8711529356060606,
+    "confusion_matrix": [
+      [
+        119,
+        15
+      ],
+      [
+        19,
+        111
+      ]
+    ],
+    "class_labels": [
+      "0",
+      "1"
+    ],
+    "roc_auc": 0.9182548794489094,
+    "cv_mean": 0.8695284698236959,
+    "cv_std": 0.010657202152897116,
+    "train_rows": 936,
+    "test_rows": 264,
+    "dataset_rows": 1200,
+    "engineered_columns": 13,
+    "missing_report": {
+      "ph_level": 15,
+      "turbidity_ntu": 8,
+      "dissolved_oxygen_mg_l": 20,
+      "residual_chlorine_mg_l": 10,
+      "water_temperature_c": 16,
+      "conductivity_us_cm": 16,
+      "nitrate_mg_l": 11,
+      "heavy_metals_index": 19,
+      "rainfall_mm_24h": 17,
+      "pipe_pressure_kpa": 16
+    }
+  },
+  "prediction": {
+    "raw": 1,
+    "label": "Contamination likely",
+    "class": "1",
+    "probabilities": [
+      {
+        "class": "0",
+        "label": "Stable sample",
+        "probability": 0.0019548967055899036
+      },
+      {
+        "class": "1",
+        "label": "Contamination likely",
+        "probability": 0.9980451032944101
+      }
+    ],
+    "confidence": 0.9980451032944101
+  },
+  "input_values": {
+    "ph_level": 7.4,
+    "turbidity_ntu": 12.5,
+    "dissolved_oxygen_mg_l": 4.2,
+    "residual_chlorine_mg_l": 0.35,
+    "water_temperature_c": 29,
+    "conductivity_us_cm": 1350,
+    "nitrate_mg_l": 38,
+    "heavy_metals_index": 0.72,
+    "rainfall_mm_24h": 82,
+    "pipe_pressure_kpa": 145
+  },
+  "synthetic_data": true,
+  "created_at": "2026-12-18T11:31:38.853356+00:00",
+  "libraries": {
+    "python": "3.13.18",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1"
+  },
+  "limitations": "Educational synthetic-data demonstration only. Not a certified water-safety or public-health system; always use accredited laboratory testing for real water decisions."
+}

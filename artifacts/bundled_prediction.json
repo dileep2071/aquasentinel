@@ -1,0 +1,18 @@
+{
+  "raw": 1,
+  "label": "Contamination likely",
+  "class": "1",
+  "probabilities": [
+    {
+      "class": "0",
+      "label": "Stable sample",
+      "probability": 0.0019548967055899036
+    },
+    {
+      "class": "1",
+      "label": "Contamination likely",
+      "probability": 0.9980451032944101
+    }
+  ],
+  "confidence": 0.9980451032944101
+}

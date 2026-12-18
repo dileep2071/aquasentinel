@@ -1,0 +1,25 @@
+{
+  "dataset": "urban_water_synthetic.csv",
+  "rows": 1200,
+  "columns": 14,
+  "synthetic": true,
+  "seed": 7397,
+  "target": "contamination_event",
+  "target_distribution": {
+    "0": 611,
+    "1": 589
+  },
+  "missing_values_per_feature": {
+    "ph_level": 15,
+    "turbidity_ntu": 8,
+    "dissolved_oxygen_mg_l": 20,
+    "residual_chlorine_mg_l": 10,
+    "water_temperature_c": 16,
+    "conductivity_us_cm": 16,
+    "nitrate_mg_l": 11,
+    "heavy_metals_index": 19,
+    "rainfall_mm_24h": 17,
+    "pipe_pressure_kpa": 16
+  },
+  "notice": "Synthetic educational data. No real people, utility customers, patients, water samples or payment accounts are represented."
+}
